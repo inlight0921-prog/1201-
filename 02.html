@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박스모델링</title>
+    <style>
+      /*기본스타일*/
+       *{
+        margin: 0;
+        padding: 0;
+       }
+       body{
+        font-family: 맑은고딕;
+        color: #333333;
+        font-size: 12px;
+       }
+       a{text-decoration: none;}
+       ul,li{
+        list-style: none;
+       }
+       img{border: 0;}
+
+
+      /*레이아웃스타일*/
+      #header{ 
+        width: 100%; height: 150px;
+        background-color: aquamarine;
+      }
+      .logo{
+        float: left;
+        margin:50px 50px 50px 50px;
+        width: 120px;
+        height: 50px;
+        background-color: rgb(232, 214, 50);
+      }
+      .nav{
+        float: left;
+        margin: 60px 0 0 100px;
+       }
+       .nav > li{ 
+        float: left;
+        margin-right:40px;
+       }
+       .nav > li > a{
+         font-size: 20px;
+       }
+
+       #main_img{ 
+        width: 100%; height: 400px;
+        background-color: brown;
+      }
+
+       #contents{ 
+        width: 100%; height: 1000px;
+        background-color: rgb(99, 213, 18);
+       }
+       #contents > div{
+        width: 80%;
+        height: 200px;
+        background-color: aliceblue;
+        margin: 0 auto;
+        margin-top: 20px;
+       }
+
+       #com{}
+       #com > .com_h{
+        width: 100%;
+        height: 30px;
+        text-align: center;
+       }
+       #com > .com_h > h3{
+        font-size: 18px;
+        color: blue;
+        font-family:맑은고딕;
+        font-weight: 700;
+       }
+
+       
+
+       #footer{ 
+        width: 100%; height: 120px;
+        background-color: antiquewhite;
+      }
+
+    </style>
+</head>
+<body>
+    <!-- 상단영역 -->
+    <div id="header">
+      <h1 class="logo">LOGO</h1>
+      <ul class="nav">
+        <li><a href="">회사소개</a></li>
+        <li><a href="">제품소개</a></li>
+        <li><a href="">인사채용</a></li>
+        <li><a href="">자유게시판</a></li>
+      </ul>
+    </div>
+    
+    <!-- 메인이미지영역 -->
+    <div id="main_img">main_im</div>
+    
+     <!--내용 영역  -->
+    <div id="contents">
+        <!-- 회사소개 -->
+        <div id="com">
+            <div class="com_h">
+              <h3>회사소개</h3>
+            </div>
+           <div class="com_b">
+            <p>회사소개 내용</p>
+           </div>         
+        </div>
+
+        <!-- 제품소개 -->
+        <div id="pro">
+             <div>
+              <h3>제품소개</h3>
+            </div>
+           <div>
+            <p>제품소개 내용</p>
+           </div>        
+        </div>
+
+        <!-- 인사채용 -->
+        <div id="inc">인사채용</div>
+
+        <!-- 자유게시판 -->
+        <div id="bor">자유게시</div>
+    </div>
+
+    <!-- 하단영역 -->
+    <div id="footer">footer</div>
+</body>
+</html>

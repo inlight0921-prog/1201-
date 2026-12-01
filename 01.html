@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     /*  
+       선택자{속성:속성값; 속성2:속성값2}
+     */
+
+     /*전체선택자: 모든 요소에 스타일 적용하는 선택자 */
+     *{font-size: 20px;}
+
+     /*태그선택자: 선택자를 태그명으로 지정하는 선택자*/
+     h1{color:red;}
+     h2{color:blue;}
+     h3{color:green;}
+
+     /*클래스선택자:특정 요소(태그) 하나 또는 한개 이상에 스타일을 지정하는 선택자*/
+     .txt{
+        font-family:바탕체;
+        font-size: 50px;
+     }
+
+      /*id 선택자:특정 요소(태그) 하나에 스타일을 지정하는 선택자*/
+      #txt01{
+        background-color: aqua;
+      }
+    </style>
+</head>
+<body>
+    <!--   -->
+    <h1 class="txt">큰제목</h1>
+    <h2 class="txt">두번째 제목</h2>
+    <h3 id="txt01">세번째 제목</h3>
+</body>
+</html>
